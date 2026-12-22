@@ -1,4 +1,4 @@
-From 3a20be7c39d89e1cf0423ed1e53af7429f1b27d5 Mon Sep 17 00:00:00 2001
+From a732e47717a6f617edafee7447540cecad3f3025 Mon Sep 17 00:00:00 2001
 From: Michal Wloga <michal.wloga@envirosolutions.pl>
 Date: Wed, 11 Nov 2026 11:08:00 +0100
 Subject: [PATCH 08/16] Speed up the cell loop of the raster projector

@@ -1,4 +1,4 @@
-From e936b2ab214bfeb4df55d1da35dc2f095d31a86d Mon Sep 17 00:00:00 2001
+From f08a5bc4859b0b39978dfa596e96c78e2b6b11b3 Mon Sep 17 00:00:00 2001
 From: Michal Wloga <michal.wloga@envirosolutions.pl>
 Date: Wed, 11 Nov 2026 15:23:48 +0100
 Subject: [PATCH 14/16] [dxf] Format each group code once

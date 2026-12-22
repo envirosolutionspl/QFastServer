@@ -1,4 +1,4 @@
-From 41b86abc54b2b64fa54d6c49cc9a6c524a7c65be Mon Sep 17 00:00:00 2001
+From 92ff08bebbb314dc24db05122baf7810af4916d8 Mon Sep 17 00:00:00 2001
 From: Michal Wloga <michal.wloga@envirosolutions.pl>
 Date: Wed, 11 Nov 2026 10:08:56 +0100
 Subject: [PATCH 06/16] Keep the extent read from the project when layers are

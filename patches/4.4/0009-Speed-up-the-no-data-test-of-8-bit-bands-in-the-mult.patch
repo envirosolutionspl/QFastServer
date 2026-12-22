@@ -1,4 +1,4 @@
-From d1a353ab99e8040b5843bb348b949c1b19d31bae Mon Sep 17 00:00:00 2001
+From 1718eca68174c88976763ae7894ff0c45d414dc5 Mon Sep 17 00:00:00 2001
 From: Michal Wloga <michal.wloga@envirosolutions.pl>
 Date: Wed, 11 Nov 2026 14:04:23 +0100
 Subject: [PATCH 09/16] Speed up the no data test of 8-bit bands in the
@@ -72,10 +72,10 @@ index 361356b9c7..a990641284 100644
      if ( fastDraw ) //fast rendering if no transparency, stretching, color inversion, etc.
      {
 diff --git a/tests/src/python/CMakeLists.txt b/tests/src/python/CMakeLists.txt
-index ba11f57526..0f3831c3fb 100644
+index 0e8ac10c03..f1cec1980b 100644
 --- a/tests/src/python/CMakeLists.txt
 +++ b/tests/src/python/CMakeLists.txt
-@@ -252,6 +252,7 @@ ADD_PYTHON_TEST(PyQgsMessageLogViewer test_qgsmessagelogviewer.py)
+@@ -253,6 +253,7 @@ ADD_PYTHON_TEST(PyQgsMessageLogViewer test_qgsmessagelogviewer.py)
  ADD_PYTHON_TEST(PyQgsMetadataBase test_qgsmetadatabase.py)
  ADD_PYTHON_TEST(PyQgsMetadataUtils test_qgsmetadatautils.py)
  ADD_PYTHON_TEST(PyQgsMssqlSqlQueryBuilder test_qgsmssqlsqlquerybuilder.py)

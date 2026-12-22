@@ -1,4 +1,4 @@
-From 912e5e55e5fa2ade3c03f5f292bcb6bd9404d078 Mon Sep 17 00:00:00 2001
+From 02a5811924c885f3d343ac22c7580d38a15216e2 Mon Sep 17 00:00:00 2001
 From: Michal Wloga <michal.wloga@envirosolutions.pl>
 Date: Wed, 11 Nov 2026 14:04:23 +0100
 Subject: [PATCH 10/16] [gdal] Copy the cells of 8-bit bands without a call to
@@ -9,10 +9,10 @@ called memcpy() for every cell, with a size only known at run time.
 8-bit bands, the most common case, are now copied with an assignment.
 
 diff --git a/src/core/providers/gdal/qgsgdalprovider.cpp b/src/core/providers/gdal/qgsgdalprovider.cpp
-index 9d74ab0028..5c64db86e2 100644
+index d1f1dd8da5..e4b542c1a2 100644
 --- a/src/core/providers/gdal/qgsgdalprovider.cpp
 +++ b/src/core/providers/gdal/qgsgdalprovider.cpp
-@@ -1261,7 +1261,10 @@ bool QgsGdalProvider::readBlock( int bandNo, QgsRectangle const &reqExtent, int
+@@ -1257,7 +1257,10 @@ bool QgsGdalProvider::readBlock( int bandNo, QgsRectangle const &reqExtent, int
          src += ( tmpCol - lastCol ) * dataSize;
          lastCol = tmpCol;
        }

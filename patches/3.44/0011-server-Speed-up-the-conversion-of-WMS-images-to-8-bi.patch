@@ -1,4 +1,4 @@
-From cd053df4d6330acbd106eac8f7490a75edfa9984 Mon Sep 17 00:00:00 2001
+From 633b9f5cc3ede53d4039286eeb610650d12ae8c0 Mon Sep 17 00:00:00 2001
 From: Michal Wloga <michal.wloga@envirosolutions.pl>
 Date: Wed, 11 Nov 2026 14:04:23 +0100
 Subject: [PATCH 11/15] [server] Speed up the conversion of WMS images to 8

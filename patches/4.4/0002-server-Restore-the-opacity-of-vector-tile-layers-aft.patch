@@ -1,4 +1,4 @@
-From 51921bc3d521c4e19e894bd575aa8693af8cf5aa Mon Sep 17 00:00:00 2001
+From ab00ce523775923376a9d717338f73728957637f Mon Sep 17 00:00:00 2001
 From: Michal Wloga <michal.wloga@envirosolutions.pl>
 Date: Wed, 11 Nov 2026 09:06:45 +0100
 Subject: [PATCH 02/16] [server] Restore the opacity of vector tile layers

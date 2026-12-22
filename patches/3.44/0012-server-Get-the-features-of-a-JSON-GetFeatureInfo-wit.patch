@@ -1,4 +1,4 @@
-From cbf5f3cc52e0957b56f07ebd8795e350855265bd Mon Sep 17 00:00:00 2001
+From c64f96c13843563d137ec9acfa55d82ccf418b30 Mon Sep 17 00:00:00 2001
 From: Michal Wloga <michal.wloga@envirosolutions.pl>
 Date: Wed, 11 Nov 2026 14:05:09 +0100
 Subject: [PATCH 12/15] [server] Get the features of a JSON GetFeatureInfo with

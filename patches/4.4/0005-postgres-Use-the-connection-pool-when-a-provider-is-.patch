@@ -1,4 +1,4 @@
-From ee5acc1b9eb37a1e71c7902bff289853f896493e Mon Sep 17 00:00:00 2001
+From 82d345f89deba0ff0303148f3138f166f530ad08 Mon Sep 17 00:00:00 2001
 From: Michal Wloga <michal.wloga@envirosolutions.pl>
 Date: Wed, 11 Nov 2026 09:56:28 +0100
 Subject: [PATCH 05/16] [postgres] Use the connection pool when a provider is

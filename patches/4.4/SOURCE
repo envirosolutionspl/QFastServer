@@ -1,5 +1,5 @@
 upstream: https://github.com/qgis/QGIS
-base: 07cadf6f102c52615dc1e9d66c024da370365889 (final-4_4_0)
+base: f2b8ea18021510ac6302781a5ad46e3bc55a072a (final-4_4_1)
 branch: fast-server-4_4
-head: d49fbeeab473cba701fecb489170f68d233cbb8c
-tree: 0661c127867d680d27bd51c98ed4f7bae2b05618
+head: 8fd6e03777b2cb168ab0b972b1c1a41e2d58d3ca
+tree: 62034b614059de63bd89333e3e4a5195c4a2f1db

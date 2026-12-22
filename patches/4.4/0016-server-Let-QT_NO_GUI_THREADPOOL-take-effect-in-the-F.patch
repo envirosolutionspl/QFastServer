@@ -1,4 +1,4 @@
-From d49fbeeab473cba701fecb489170f68d233cbb8c Mon Sep 17 00:00:00 2001
+From 8fd6e03777b2cb168ab0b972b1c1a41e2d58d3ca Mon Sep 17 00:00:00 2001
 From: Michal Wloga <michal.wloga@envirosolutions.pl>
 Date: Wed, 25 Nov 2026 19:11:35 +0100
 Subject: [PATCH 16/16] [server] Let QT_NO_GUI_THREADPOOL take effect in the

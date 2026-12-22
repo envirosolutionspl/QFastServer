@@ -21,13 +21,15 @@ Use the row of the QGIS Server version you run today.
 
 | QGIS Server | Values for the build | Patch series | State |
 | --- | --- | --- | --- |
-| 3.44.16 (LTR) | [versions/3.44.16.env](versions/3.44.16.env) | [3.44](patches/3.44), 15 patches | released: [3.44.16-qfs.1](https://github.com/envirosolutionspl/QFastServer/releases/tag/3.44.16-qfs.1) |
+| 3.44.17 (LTR) | [versions/3.44.17.env](versions/3.44.17.env) | [3.44](patches/3.44), 15 patches | released: [3.44.17-qfs.1](https://github.com/envirosolutionspl/QFastServer/releases/tag/3.44.17-qfs.1) |
+| 3.44.16 | [versions/3.44.16.env](versions/3.44.16.env) | [3.44](patches/3.44), 15 patches | released: [3.44.16-qfs.1](https://github.com/envirosolutionspl/QFastServer/releases/tag/3.44.16-qfs.1) |
 | 3.44.15 | [versions/3.44.15.env](versions/3.44.15.env) | [3.44](patches/3.44), 15 patches | released: [3.44.15-qfs.2](https://github.com/envirosolutionspl/QFastServer/releases/tag/3.44.15-qfs.2) |
+| 4.4.1 | [versions/4.4.1.env](versions/4.4.1.env) | [4.4](patches/4.4), 16 patches | released: [4.4.1-qfs.1](https://github.com/envirosolutionspl/QFastServer/releases/tag/4.4.1-qfs.1) |
 | 4.4.0 | [versions/4.4.0.env](versions/4.4.0.env) | [4.4](patches/4.4), 16 patches | released: [4.4.0-qfs.2](https://github.com/envirosolutionspl/QFastServer/releases/tag/4.4.0-qfs.2) |
 | any other version | — | — | not supported |
 
 Each image is built from the upstream tag of its version with the patches applied. The upstream tests were
-run on the patched tags `final-3_44_16` and `final-4_4_0` ([SOURCE](patches/3.44/SOURCE),
+run on the patched tags `final-3_44_17`, `final-3_44_16`, `final-4_4_1` and `final-4_4_0` ([SOURCE](patches/3.44/SOURCE),
 [SOURCE](patches/4.4/SOURCE)); for 3.44.15 they were run on the branch `release-3_44` 28 commits after its tag.
 4.4 is built with Qt 6. What was verified for a release is in its notes.
 

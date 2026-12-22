@@ -1,4 +1,4 @@
-From 3637c49389d18fd348d3becf446447ed7725dea7 Mon Sep 17 00:00:00 2001
+From 145d525f921e31de2e3c5cbb52109956218efbfb Mon Sep 17 00:00:00 2001
 From: Michal Wloga <michal.wloga@envirosolutions.pl>
 Date: Wed, 11 Nov 2026 09:56:28 +0100
 Subject: [PATCH 05/15] [postgres] Use the connection pool when a provider is
@@ -11,10 +11,10 @@ The constructor now takes its connection from the connection pool and releases i
 Measured with QGIS Server and a project with 200 PostGIS layers: project loading 1.17 s -> 0.79 s for one process, 2.4 s -> 1.0 s when 4 processes start at the same time.
 
 diff --git a/src/providers/postgres/qgspostgresprovider.cpp b/src/providers/postgres/qgspostgresprovider.cpp
-index 10a7d0b002..63bbe65913 100644
+index acbfffdaf4..634f6b9a28 100644
 --- a/src/providers/postgres/qgspostgresprovider.cpp
 +++ b/src/providers/postgres/qgspostgresprovider.cpp
-@@ -160,7 +160,18 @@ QgsPostgresProvider::QgsPostgresProvider( QString const &uri, const ProviderOpti
+@@ -162,7 +162,18 @@ QgsPostgresProvider::QgsPostgresProvider( QString const &uri, const ProviderOpti
      return;
    }
  
@@ -34,7 +34,7 @@ index 10a7d0b002..63bbe65913 100644
    if ( !mConnectionRO )
    {
      return;
-@@ -296,7 +307,7 @@ QgsPostgresProvider::QgsPostgresProvider( QString const &uri, const ProviderOpti
+@@ -298,7 +309,7 @@ QgsPostgresProvider::QgsPostgresProvider( QString const &uri, const ProviderOpti
    mLayerMetadata.setCrs( crs() );
  
    // Constructor is called in another thread than the thread where the provider will live,
@@ -43,7 +43,7 @@ index 10a7d0b002..63bbe65913 100644
    if ( flags.testFlag( Qgis::DataProviderReadFlag::ParallelThreadLoading ) )
      disconnectDb();
  }
-@@ -467,7 +478,15 @@ void QgsPostgresProvider::disconnectDb()
+@@ -469,7 +480,15 @@ void QgsPostgresProvider::disconnectDb()
  {
    if ( mConnectionRO )
    {
@@ -73,10 +73,10 @@ index ac557c4f8f..9d54e9b1b0 100644
  
      QgsPostgresConn *connectionRO() const;
 diff --git a/tests/src/python/test_provider_postgres.py b/tests/src/python/test_provider_postgres.py
-index b1b5e2f8a2..05e25d7c24 100644
+index c71a81d12b..e391774888 100644
 --- a/tests/src/python/test_provider_postgres.py
 +++ b/tests/src/python/test_provider_postgres.py
-@@ -5754,6 +5754,44 @@ class TestPyQgsPostgresProviderAsyncCreation(QgisTestCase):
+@@ -5801,6 +5801,44 @@ class TestPyQgsPostgresProviderAsyncCreation(QgisTestCase):
  
          settings.setVariantValue(current_value)
  

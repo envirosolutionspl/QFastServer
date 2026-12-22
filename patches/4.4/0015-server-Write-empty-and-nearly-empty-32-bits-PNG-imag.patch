@@ -1,4 +1,4 @@
-From 999ee148970d3e8db9f16b66102764a694f47dc3 Mon Sep 17 00:00:00 2001
+From 1dfd349d68b3e17e45768a9270ca46c09cd009fa Mon Sep 17 00:00:00 2001
 From: Michal Wloga <michal.wloga@envirosolutions.pl>
 Date: Tue, 17 Nov 2026 09:45:18 +0100
 Subject: [PATCH 15/16] [server] Write empty and nearly empty 32 bits PNG

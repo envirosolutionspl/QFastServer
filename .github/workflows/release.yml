@@ -100,8 +100,17 @@ jobs:
           echo "$GITHUB_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
           docker tag "qfastserver:$VERSION" "$IMAGE:$TAG"
           docker tag "qfastserver:$VERSION" "$IMAGE:$VERSION"
-          docker push "$IMAGE:$TAG"
-          docker push "$IMAGE:$VERSION"
+          # the registry sometimes refuses a layer (unknown blob); what is already pushed is not sent again
+          push() {
+            for delay in 30 60 120 240 0; do
+              if docker push "$1"; then return 0; fi
+              echo "::warning::docker push $1 failed"
+              sleep "$delay"
+            done
+            return 1
+          }
+          push "$IMAGE:$TAG"
+          push "$IMAGE:$VERSION"
 
       - name: Create the release
         if: env.TAG != ''
